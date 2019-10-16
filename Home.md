@@ -10,7 +10,7 @@ last	Int
 
 query	String!	
 
-type	SearchType!	@@@
+type	SearchType!	<-
 
 
 # SearchType
@@ -19,7 +19,7 @@ ISSUE
 
 REPOSITORY
 
-USER @@@
+USER <-
 
 
 # SearchResultItemConnection
@@ -30,7 +30,7 @@ edges ([SearchResultItemEdge])
 
 issueCount (Int!)
 
-nodes ([SearchResultItem]) @@@
+nodes ([SearchResultItem]) <-
 
 pageInfo (PageInfo!)
 
@@ -49,13 +49,13 @@ Issue
 
 MarketplaceListing
 
-Organization @@@
+Organization <-
 
 PullRequest
 
 Repository
 
-User @@@
+User <-
 
 
 # User
@@ -64,7 +64,7 @@ Implements
 
 Connections
 
-Fields @@@
+Fields <-
 
 
 # Organization
@@ -73,4 +73,4 @@ Implements
 
 Connections
 
-Fields @@@
+Fields <-
