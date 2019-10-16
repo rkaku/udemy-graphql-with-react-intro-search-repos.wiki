@@ -68,7 +68,7 @@ Implements
 
 Connections
 
-Fields <-
+Fields <=
 
 
 # User
@@ -77,4 +77,4 @@ Implements
 
 Connections
 
-Fields <-
+Fields <=
