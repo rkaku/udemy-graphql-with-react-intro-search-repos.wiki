@@ -58,7 +58,7 @@ Repository
 User <-
 
 
-# User
+# Organization
 
 Implements
 
@@ -67,7 +67,7 @@ Connections
 Fields <-
 
 
-# Organization
+# User
 
 Implements
 
