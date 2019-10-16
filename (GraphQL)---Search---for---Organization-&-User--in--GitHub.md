@@ -1,3 +1,7 @@
+GraphQL API v4 > [Query][1]
+
+[1]: https://developer.github.com/v4/query/ "https://developer.github.com/v4/query/"
+
 # search (SearchResultItemConnection!)
 
 after	String	
