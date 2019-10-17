@@ -19,7 +19,7 @@ type	SearchType!	<-
 
 
 # SearchType
-##### search > SearchType
+##### > search > SearchType
 
 ISSUE
 
@@ -28,7 +28,7 @@ REPOSITORY <-
 USER
 
 # (SearchResultItemConnection!)
-##### search (SearchResultItemConnection!) > SearchResultItemConnection
+##### > search (SearchResultItemConnection!) > SearchResultItemConnection
 
 codeCount (Int!)
 
@@ -86,7 +86,7 @@ Connections <-
 [3]: https://developer.github.com/v4/object/repository/#fields "https://developer.github.com/v4/object/repository/#fields"
 
 # stargazers (StargazerConnection!)
-##### > Connections >stargazers (StargazerConnection!)
+##### > Connections > stargazers (StargazerConnection!)
 
 after	String	
 
