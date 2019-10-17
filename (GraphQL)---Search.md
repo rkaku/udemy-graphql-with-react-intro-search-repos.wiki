@@ -3,7 +3,7 @@ GraphQL API v4 > [Query][1] > Connections > search
 [1]: https://developer.github.com/v4/query/ "https://developer.github.com/v4/query/"
 
 # search (SearchResultItemConnection!)
-###### > Connections > search
+##### > Connections > search
 
 after	String	
 
@@ -74,15 +74,18 @@ Implements
 
 Connections
 
-Fields [@][2] <-
+[Fields][3] <-
 
+[3]: https://developer.github.com/v4/object/organization/#fields "https://developer.github.com/v4/object/organization/#fields"
 
 # User
-##### > SearchResultItem > [User][3]
-[3]: https://developer.github.com/v4/object/user/ "https://developer.github.com/v4/object/user/"
+##### > SearchResultItem > [User][4]
+[4]: https://developer.github.com/v4/object/user/ "https://developer.github.com/v4/object/user/"
 
 Implements
 
 Connections
 
-Fields [@][3] <-
+[Fields][5] <-
+
+[5]: https://developer.github.com/v4/object/user/#fields "https://developer.github.com/v4/object/user/#fields"
