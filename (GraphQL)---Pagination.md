@@ -3,7 +3,7 @@ GraphQL API v4 > [Query][1] > Connections > search
 [1]: https://developer.github.com/v4/query/ "https://developer.github.com/v4/query/"
 
 # search (SearchResultItemConnection!)
-###### > Connections > search
+##### > Connections > search
 
 after	String	
 
@@ -74,13 +74,40 @@ User
 
 # Repository
 ##### > SearchResultItem > [Repository][2]
+
 [2]: https://developer.github.com/v4/object/repository/ "https://developer.github.com/v4/object/repository/"
 
 Implements
 
-Connections
+Connections <-
 
-Fields [@][2] <-
+[Fields][3] <-
+
+[3]: https://developer.github.com/v4/object/repository/#fields "https://developer.github.com/v4/object/repository/#fields"
+
+# stargazers (StargazerConnection!)
+##### > Connections >stargazers (StargazerConnection!)
+
+after	String	
+
+before	String	
+
+first	Int	
+
+last	Int	
+
+orderBy	StarOrder	
+
+# (StargazerConnection!)
+##### > stargazers (StargazerConnection!) > StargazerConnection
+
+edges ([StargazerEdge])
+
+nodes ([User])
+
+pageInfo (PageInfo!)
+
+totalCount (Int!) <=
 
 # (PageInfo!)
 ##### > (SearchResultItemConnection!) > pageInfo (PageInfo!) > PageInfo
