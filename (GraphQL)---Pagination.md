@@ -72,7 +72,8 @@ Repository <-
 User
 
 # Repository
-##### > SearchResultItem > Repository
+##### > SearchResultItem > [Repository][2]
+[2]: https://developer.github.com/v4/object/repository/ "https://developer.github.com/v4/object/repository/"
 
 Implements
 
