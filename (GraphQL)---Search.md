@@ -74,7 +74,7 @@ Implements
 
 Connections
 
-Fields @ <-
+Fields [@][2] <-
 
 
 # User
@@ -85,4 +85,4 @@ Implements
 
 Connections
 
-Fields @ <-
+Fields [@][3] <-
