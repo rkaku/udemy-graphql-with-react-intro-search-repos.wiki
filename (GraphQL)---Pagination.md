@@ -1,0 +1,92 @@
+GraphQL API v4 > [Query][1] > Connections > search 
+
+[1]: https://developer.github.com/v4/query/ "https://developer.github.com/v4/query/"
+
+# search (SearchResultItemConnection!)
+
+after	String	
+
+before	String	
+
+first	Int	
+
+last	Int	
+
+query	String!	
+
+type	SearchType!	<-
+
+
+# SearchType
+##### search > SearchType
+
+ISSUE
+
+REPOSITORY <-
+
+USER
+
+# (SearchResultItemConnection!)
+##### search (SearchResultItemConnection!) > SearchResultItemConnection
+
+codeCount (Int!)
+
+edges ([SearchResultItemEdge]) <-
+
+issueCount (Int!)
+
+nodes ([SearchResultItem])
+
+pageInfo (PageInfo!) <-
+
+repositoryCount (Int!) <=
+
+userCount (Int!)
+
+wikiCount (Int!)
+
+# ([SearchResultItemEdge])
+##### > edges ([SearchResultItemEdge]) > SearchResultItemEdge
+
+cursor (String!)
+
+node (SearchResultItem) <-
+
+textMatches ([TextMatch])
+
+# (SearchResultItem)
+##### > node (SearchResultItem) > SearchResultItem
+
+App
+
+Issue
+
+MarketplaceListing
+
+Organization
+
+PullRequest
+
+Repository <-
+
+User
+
+# Repository
+##### > SearchResultItem > Repository
+
+Implements
+
+Connections
+
+Fields <=
+
+# (PageInfo!)
+##### > (SearchResultItemConnection!) > pageInfo (PageInfo!) > PageInfo
+
+endCursor (String)
+
+hasNextPage (Boolean!)
+
+hasPreviousPage (Boolean!)
+
+startCursor (String)
