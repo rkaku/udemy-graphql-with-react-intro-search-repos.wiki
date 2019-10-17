@@ -80,7 +80,7 @@ Implements
 
 Connections
 
-Fields @ <-
+Fields [@][2] <-
 
 # (PageInfo!)
 ##### > (SearchResultItemConnection!) > pageInfo (PageInfo!) > PageInfo
