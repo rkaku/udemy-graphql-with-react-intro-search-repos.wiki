@@ -51,7 +51,7 @@ wikiCount (Int!)
 
 cursor (String!) <=
 
-node (SearchResultItem) <- <- <-
+node (SearchResultItem) <-
 
 textMatches ([TextMatch])
 
@@ -68,7 +68,7 @@ Organization
 
 PullRequest
 
-Repository <-
+Repository <<<---
 
 User
 
@@ -80,15 +80,15 @@ Implements
 
 Connections
 
-Fields <=
+Fields @ <-
 
 # (PageInfo!)
 ##### > (SearchResultItemConnection!) > pageInfo (PageInfo!) > PageInfo
 
-endCursor (String)
+endCursor (String) <=
 
-hasNextPage (Boolean!)
+hasNextPage (Boolean!) <=
 
-hasPreviousPage (Boolean!)
+hasPreviousPage (Boolean!) <=
 
-startCursor (String)
+startCursor (String) <=
