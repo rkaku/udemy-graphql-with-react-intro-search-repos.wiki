@@ -57,13 +57,13 @@ Issue
 
 MarketplaceListing
 
-Organization <-
+Organization <<<---
 
 PullRequest
 
 Repository
 
-User <-
+User <<<---
 
 
 # Organization
@@ -74,7 +74,7 @@ Implements
 
 Connections
 
-Fields <=
+Fields @ <-
 
 
 # User
@@ -85,4 +85,4 @@ Implements
 
 Connections
 
-Fields <=
+Fields @ <-
