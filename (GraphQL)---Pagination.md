@@ -49,7 +49,7 @@ wikiCount (Int!)
 # ([SearchResultItemEdge])
 ##### > edges ([SearchResultItemEdge]) > SearchResultItemEdge
 
-cursor (String!)
+cursor (String!) <=
 
 node (SearchResultItem) <-
 
