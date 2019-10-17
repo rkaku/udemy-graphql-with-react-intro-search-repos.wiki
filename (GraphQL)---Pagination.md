@@ -51,7 +51,7 @@ wikiCount (Int!)
 
 cursor (String!) <=
 
-node (SearchResultItem) <-
+node (SearchResultItem) <- <- <-
 
 textMatches ([TextMatch])
 
