@@ -20,7 +20,7 @@ starrable (Starrable) <-
 
 clientMutationId (String)
 
-starrableId (ID!) => search > edges > node > id
+starrableId (ID!) => data > search > edges > node > id
 
 # (Starrable)
 ##### > Return fields > starrable (Starrable) > Starrable
