@@ -67,7 +67,8 @@ User <-
 
 
 # Organization
-##### > SearchResultItem > Organization
+##### > SearchResultItem > [Organization][2]
+[2]: https://developer.github.com/v4/object/organization/ "https://developer.github.com/v4/object/organization/"
 
 Implements
 
@@ -77,7 +78,8 @@ Fields <=
 
 
 # User
-##### > SearchResultItem > User
+##### > SearchResultItem > [User][3]
+[3]: https://developer.github.com/v4/object/user/ "https://developer.github.com/v4/object/user/"
 
 Implements
 
