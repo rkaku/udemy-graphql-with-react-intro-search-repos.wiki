@@ -3,6 +3,7 @@ GraphQL API v4 > [Query][1] > Connections > search
 [1]: https://developer.github.com/v4/query/ "https://developer.github.com/v4/query/"
 
 # search (SearchResultItemConnection!)
+###### > Connections > search
 
 after	String	
 
@@ -18,6 +19,7 @@ type	SearchType!	<-
 
 
 # SearchType
+##### > search > SearchType
 
 ISSUE
 
@@ -26,7 +28,8 @@ REPOSITORY
 USER <-
 
 
-# SearchResultItemConnection
+# (SearchResultItemConnection!)
+##### > search (SearchResultItemConnection!) > SearchResultItemConnection
 
 codeCount (Int!)
 
@@ -45,7 +48,8 @@ userCount (Int!)
 wikiCount (Int!)
 
 
-# SearchResultItem
+# ([SearchResultItem])
+##### > nodes ([SearchResultItem]) > SearchResultItem
 
 App
 
@@ -63,6 +67,7 @@ User <-
 
 
 # Organization
+##### > SearchResultItem > Organization
 
 Implements
 
@@ -72,6 +77,7 @@ Fields <=
 
 
 # User
+##### > SearchResultItem > User
 
 Implements
 
