@@ -3,6 +3,7 @@ GraphQL API v4 > [Query][1] > Connections > search
 [1]: https://developer.github.com/v4/query/ "https://developer.github.com/v4/query/"
 
 # search (SearchResultItemConnection!)
+###### > Connections > search
 
 after	String	
 
