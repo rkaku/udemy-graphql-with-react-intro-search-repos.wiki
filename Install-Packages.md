@@ -1,3 +1,3 @@
-apollo-boost
-graphql
-react-apollo
+# apollo-boost
+# graphql
+# react-apollo
