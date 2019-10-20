@@ -18,12 +18,12 @@ query	String!
 type	SearchType!	<-
 
 
-# SearchType
+# SearchType!
 ##### > search > SearchType
 
 ISSUE
 
-REPOSITORY <-
+REPOSITORY <<==
 
 USER
 
@@ -79,9 +79,9 @@ User
 
 Implements
 
-Connections <-
+Connections -<-<-
 
-[Fields][3] <-
+[Fields][3] -<-<-
 
 [3]: https://developer.github.com/v4/object/repository/#fields "https://developer.github.com/v4/object/repository/#fields"
 
