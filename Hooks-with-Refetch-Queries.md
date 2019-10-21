@@ -34,15 +34,19 @@ goNext <- PER_PAGE
 
 ### Star Count Component < App
 
-`state`
+`const StarCount`
 
-`const node' <- Search Result Component
+state
+
+node <- Search Result Component < App
 
 ### Star Status Component < Star Count Component < App
 
-`addOrRemoveStar` <- Star Count Component < App
+`const StarStatus`
 
-'node' <- Star Count Component < App
+addOrRemoveStar <- Star Count Component < App
+
+node <- Star Count Component < App
 
 ## App Component
 
