@@ -18,33 +18,39 @@
 
 ## Component Functions
 
-### Search Results Component < App
+### Search Query Component < App
 
-`const SearchResults`
+`const SearchQuery`
 
 useQuery from '@apollo/react-hooks'
 
 GRAPHQL from './graphql'
 
-state, setState <- useState <- QUERY_VARIABLES
+state, setState <= useState <= QUERY_VARIABLES <- App
 
-goPrevious <- PER_PAGE
+goPrevious <= PER_PAGE <- App
 
-goNext <- PER_PAGE
+goNext <= PER_PAGE <- App
 
 ### Star Count Component < App
 
 `const StarCount`
 
-state
+useMutation from '@apollo/react-hooks'
 
-node <- Search Result Component < App
+state <- Search Query Component <- App
 
-### Star Status Component < Star Count Component < App
+node <- Search Query Component < App
+
+### Search Mutation Component < Star Count Component < App
+
+`const SearchMutaion`
+
+### Star Status Component < Search Mutation Component < Star Count Component < App
 
 `const StarStatus`
 
-addOrRemoveStar <- Star Count Component < App
+addOrRemoveStar <- Star Count Component < Search Query Component < App
 
 node <- Star Count Component < App
 
