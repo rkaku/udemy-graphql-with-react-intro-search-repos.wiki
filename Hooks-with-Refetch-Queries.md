@@ -46,11 +46,17 @@ node <- Search Query Component < App
 
 `const SearchMutaion`
 
+import { SEARCH_REPOSITORIES, ADD_STAR, REMOVE_STAR } from './graphql'
+
+viewerHadStarred <- node <- Star Count Component <- Search Query Component < App
+
+state <- Star Count Component < App
+
 ### Star Status Component < Search Mutation Component < Star Count Component < App
 
 `const StarStatus`
 
-addOrRemoveStar <- Star Count Component < Search Query Component < App
+addOrRemoveStar <- Search Mutation Component <- Star Count Component < Search Query Component < App
 
 node <- Star Count Component < App
 
