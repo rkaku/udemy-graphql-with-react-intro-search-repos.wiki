@@ -32,7 +32,7 @@ goPrevious <= PER_PAGE <- App
 
 goNext <= PER_PAGE <- App
 
-### Star Count Component < App
+### Star Count Component < Search Query Component < App
 
 `const StarCount`
 
