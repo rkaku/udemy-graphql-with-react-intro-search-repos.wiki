@@ -18,6 +18,8 @@
 
 ## Component Functions
 
+### Search Results Component < App
+
 `const SearchResults`
 
 useQuery from '@apollo/react-hooks'
@@ -29,6 +31,18 @@ state, setState <- useState <- QUERY_VARIABLES
 goPrevious <- PER_PAGE
 
 goNext <- PER_PAGE
+
+### Star Count Component < App
+
+`state`
+
+`const node' <- Search Result Component
+
+### Star Status Component < Star Count Component < App
+
+`addOrRemoveStar` <- Star Count Component < App
+
+'node' <- Star Count Component < App
 
 ## App Component
 
