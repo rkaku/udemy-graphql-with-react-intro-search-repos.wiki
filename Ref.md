@@ -1,4 +1,20 @@
 ```
+const App = () => {
+
+  const input = useRef(null)
+
+  return (
+    <>
+      <input ref={ input }/>
+      <button onClick={() => { input.current.focus() }}>
+        Focus :)
+      </button>
+    </>
+  )
+}
+```
+
+```
 const FancyButton = React.forwardRef((props, ref) => (
   <button ref={ref} className="FancyButton">
     {props.children}
